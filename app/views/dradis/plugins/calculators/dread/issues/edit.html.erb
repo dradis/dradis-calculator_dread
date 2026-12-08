@@ -26,14 +26,14 @@
 
       <%= simple_form_for [:dread, current_project, @issue], method: :patch do |f| %>
 
-        <ul class="nav nav-pills w-100" id="cvss-tabs">
+        <ul class="nav nav-pills" id="cvss-tabs">
           <li class="nav-item">
             <a href="#dread-edit-impact" data-bs-toggle="pill" class="nav-link active">Impact: <span id="impact-score">0</span></a>
           </li>
           <li class="nav-item">
             <a href="#dread-edit-likelihood" data-bs-toggle="pill" class="nav-link">Likelihood: <span id="likelihood-score">0</span></a>
           </li>
-          <li class="nav-item pull-right">
+          <li class="nav-item">
             <a href="#dread-edit-result" data-bs-toggle="pill" class="nav-link">Result: <span id="dread-score">0</span></a>
           </li>
         </ul>
