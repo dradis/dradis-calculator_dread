@@ -26,7 +26,7 @@
 
       <%= simple_form_for [:dread, current_project, @issue], method: :patch do |f| %>
 
-        <ul class="nav nav-pills" data-controller="nav-pills" id="cvss-tabs">
+        <ul class="nav nav-pills nav-justified" data-controller="nav-pills" id="cvss-tabs">
           <li class="nav-item">
             <a href="#dread-edit-impact" data-bs-toggle="pill" class="nav-link active">Impact: <span id="impact-score">0</span></a>
           </li>
